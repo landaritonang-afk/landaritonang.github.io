@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistem Pendaftaran Tanah</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+    background: url('https://images.unsplash.com/photo-1581091870627-3b1c1c6d3c1b') no-repeat center center fixed;
+    background-size: cover;
+}
+.overlay {
+    background: rgba(0,0,0,0.7);
+    min-height: 100vh;
+    padding: 30px;
+}
+.card {
+    border-radius: 15px;
+}
+</style>
+</head>
+
+<body>
+<div class="overlay">
+<div class="container">
+
+<!-- FORM PENDAFTARAN -->
+<div class="card shadow-lg mb-4">
+<div class="card-header bg-dark text-white text-center">
+<h3>Form Pendaftaran Tanah</h3>
+</div>
+<div class="card-body">
+<form>
+<div class="row">
+<div class="col-md-6 mb-3">
+<input type="text" class="form-control" placeholder="Nama Lengkap">
+</div>
+<div class="col-md-6 mb-3">
+<input type="text" class="form-control" placeholder="NIK">
+</div>
+</div>
+
+<div class="row">
+<div class="col-md-6 mb-3">
+<input type="number" class="form-control" placeholder="Luas Tanah">
+</div>
+<div class="col-md-6 mb-3">
+<select class="form-select">
+<option>Pilih Status Tanah</option>
+<option>SHM</option>
+<option>HGB</option>
+<option>Girik</option>
+</select>
+</div>
+</div>
+
+<div class="mb-3">
+<label>Upload Dokumen</label>
+<input type="file" class="form-control">
+</div>
+
+<div class="mb-3">
+<label>Jenis Pengajuan</label><br>
+<input type="radio" name="jenis"> Baru
+<input type="radio" name="jenis"> Perpanjangan
+</div>
+
+<div class="mb-3">
+<input type="checkbox"> Saya setuju dengan data yang diisi
+</div>
+
+<div class="text-center">
+<button class="btn btn-success">Simpan</button>
+<button type="reset" class="btn btn-secondary">Reset</button>
+</div>
+</form>
+</div>
+</div>
+
+<!-- TABEL DATA -->
+<div class="card">
+<div class="card-header bg-primary text-white">Data Pendaftaran</div>
+<div class="card-body">
+<table class="table table-bordered table-striped">
+<thead>
+<tr>
+<th>No</th>
+<th>Nama</th>
+<th>NIK</th>
+<th>Status</th>
+<th>Aksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Contoh Nama</td>
+<td>123456789</td>
+<td>SHM</td>
+<td>
+<button class="btn btn-warning btn-sm">Edit</button>
+<button class="btn btn-danger btn-sm">Hapus</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+</div>
+</div>
+</body>
+</html>
